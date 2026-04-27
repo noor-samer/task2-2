@@ -1,0 +1,263 @@
+*{
+    box-sizing: border-box;
+    padding:0;
+    margin:0;
+    font-family: 'Poppins', sans-serif;
+
+}
+body{
+    background-color: #313030;
+    background:linear-gradient(to right ,rgba(0,0,0,1)10%,rgba(0,0,0,0.9)50%,rgba(0,0,0,0.5)70%,rgba(0,0,0,0.2)100%) ,
+        url('imges/spider-man.jpg') ;
+    background-position: center ;
+    background-repeat: no-repeat;
+    color:white;
+    background-size: cover;
+    min-height: 100vh;
+    width:100%;
+    margin:0;
+    padding:0;
+    overflow-x: hidden;}
+
+.header{
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    justify-content: space-between;
+    padding-top: 20px ;
+    flex-direction: row;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+}
+.new-movie{
+    display: flex;
+    font-size: 14px;
+    justify-content:right;
+    align-items: start;
+    gap:3px;
+    padding:4px;
+    margin:40px;
+    margin-top: 20px;
+    font-weight: bold;
+    font-family: 'Poppins' ,sans-serif;
+
+}
+.new-movie .new{
+    background-color: rgb(247, 217, 52);
+    width:auto;
+    height: auto;
+    color:black;
+    border-radius: 4px;
+    font-weight: bold;
+    padding:2px 8px;
+    text-align: center;
+
+
+}
+.movie{
+    color:rgb(247, 217, 52);
+    padding:2px 0;
+
+}
+
+.search-box{
+    position:relative;
+    width:250px;
+    justify-content: end;
+    display: flex;
+    margin-right:30px;
+}
+.search-box input{
+    width:100%;
+    padding:10px 40px 10px 10px;
+    font-family:'Poppins' ,sans-serif ;
+    background-color: transparent;
+    justify-content: end;
+    align-items: end;
+    border-radius: 15px;
+    backdrop-filter: blur(5px);
+    outline: none;
+    border: 2px solid white;
+    text-align: center;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.search-box i{
+    position:absolute;
+    left:20px;
+    top:30%;
+    justify-content: end;
+    align-items: end;
+    color:rgb(255, 255, 255);
+    cursor: pointer;
+
+}.search-box input::placeholder {
+    color: white;
+    opacity: 1;
+    text-align: center;
+}
+.search-box ,.imdb-tag{
+    display:inline-block;
+}
+.content {
+    color:white;
+    font-family:'Poppins' ,sans-serif ;
+    margin:40px;
+    width:470px;
+    height:353px;
+    gap:40px;
+    top:211px;
+    left:160px;
+    margin-top:10vh;
+    flex-wrap: nowrap;
+    max-width: 550px;
+    
+ 
+}.content h1{
+    font-size: clamp(1.5rem ,5vw,3rem);
+    line-height: 1.1;
+    margin-bottom: 15px;
+}.release-date {
+    font-size: 1.1rem;
+    color: #f7d934;
+    margin-bottom: 20px;
+}
+
+.description {
+    line-height: 1.6;
+    color: #ddd;
+    margin-bottom: 30px;
+    font-size: 1rem;
+    margin-top: auto;
+    margin-bottom: auto
+}
+.header {
+    
+    
+}
+.search-box {
+ max-width: 150px;
+ flex-wrap: nowrap;
+}
+.movie-meta {
+display: flex;
+align-items: center;
+gap: 15px;
+margin-bottom: 20px;
+font-size: 14px;
+color: #ccc;
+}
+
+.imdb-tag {
+background: #f7d934;
+color: black;
+padding: 2px 6px;
+border-radius: 3px;
+font-weight: bold;
+font-size: 12px;
+flex-wrap: nowrap;
+display: inline-block;
+/* margin:20px; */
+
+}
+.slider-container {
+    width: 100%;
+    margin-top: 50px;
+}
+
+.slider-arrows {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    margin-left:40px;
+}
+
+.slider-arrows i {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #555;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+    font-size: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+    color:white;
+
+}.slider-arrows i:hover {
+    color:#f5c518
+
+}
+.cards-wrapper {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    white-space: nowrap;
+    scroll-behavior: smooth;
+    padding-bottom: 20px;
+}
+
+    
+.cards-wrapper::-webkit-scrollbar{
+    display: none;
+}
+.cards-wrapper{
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+
+.movie-card {
+    flex: 0 0 150px; 
+    height: 220px; 
+    background-color: #444;
+    background-size: cover; 
+    background-position: center;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.3s ease, border 0.3s ease;
+    border: 3px solid transparent;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5); 
+}
+
+.movie-card:hover, .movie-card.active {
+    border-color: #f7d934;
+    transform: translateY(-5px);
+}
+
+
+
+@media (max-width: 768px) {
+.hero {
+    padding: 20px;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.8) 50%, rgba(0,0,0,1) 100%), 
+                url('imges/spider-man.jpg');
+}
+.main-content {
+    text-align: center;
+    max-width: 100%;
+}
+.movie-meta {
+    justify-content: center;
+    align-items: center;
+    gap:8px;
+}
+.search-box{
+    max-width: 150px;
+
+}
+.header {
+    flex-direction: column;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+
+}
+.cards-wrapper {
+    overflow-x: auto; 
+}
+}

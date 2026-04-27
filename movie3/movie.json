@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "title": "Spider-Man: No Way Home",
+    "year": "2021",
+    "rating": "8.2",
+    "duration": "2h 28m",
+    "image": "imges/spider-man.jpg",
+    "description": "With Spider-Man's identity now revealed, Peter asks Doctor Strange for help. When a spell goes wrong, dangerous foes from other worlds start to appear."
+  },
+  {
+    "id": 2,
+    "title": "Avengers: Infinity War",
+    "year": "2018",
+    "rating": "8.4",
+    "duration": "2h 29m",
+    "image": "imges/advengers3.jpg",
+    "description": "The Avengers and their allies must be willing to sacrifice all in an attempt to defeat the powerful Thanos before his blitz of devastation and ruin puts an end to the universe."
+  },
+  {
+    "id": 3,
+    "title": "Avengers: Endgame",
+    "year": "2019",
+    "rating": "8.4",
+    "duration": "3h 01m",
+    "image": "imges/advenger.jpg",
+    "description": "After the devastating events of Infinity War, the universe is in ruins. With the help of remaining allies, the Avengers assemble once more in order to restore balance."
+  },
+  {
+    "id": 4,
+    "title": "X-Men: Apocalypse",
+    "year": "2016",
+    "rating": "6.9",
+    "duration": "2h 24m",
+    "image": "imges/X-man.jpg",
+    "description": "In the 1980s, the unleashed Egyptian era mutant Apocalypse returns with plans to wipe out the human race and take over the world."
+  },
+  {
+    "id": 5,
+    "title": "Shang-Chi",
+    "year": "2021",
+    "rating": "7.4",
+    "duration": "2h 12m",
+    "image": "imges/shang-she.jpg",
+    "description": "Shang-Chi, the master of weaponry-based Kung Fu, is forced to confront his past after being drawn into the Ten Rings organization."
+  },
+  {
+    "id": 6,
+    "title": "Aquaman",
+    "year": "2018",
+    "rating": "6.8",
+    "duration": "2h 23m",
+    "image": "imges/aqua-man.jpg",
+    "description": "Arthur Curry, the human-born heir to the underwater kingdom of Atlantis, goes on a quest of a lifetime to prevent a war between the ocean and land."
+  }
+]
